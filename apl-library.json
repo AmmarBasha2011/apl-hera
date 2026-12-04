@@ -1,0 +1,20 @@
+{
+  "name": "hera",
+  "package": "hera",
+  "version": "1.0.0",
+  "title": "مكتبة hera — مكتبة hera للغة APL للغة APL",
+  "description": "مكتبة hera للغة APL. كلمات عربية للغة APL تلف حزمة hera.",
+  "entry": "hera_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hera"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hera"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hera"
+}
