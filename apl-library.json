@@ -3,7 +3,7 @@
  "package": "hera",
  "version": "1.0.0",
  "title": "مكتبة hera للغة APL",
- "description": "مكتبة hera للغة APL. كلمات عربية للغة APL تلف حزمة hera.",
+ "description": "تشغيل شيفرة بايثون على Argo Workflows بأسماء عربية: المصادقة وتسلسل البيانات.",
  "entry": "hera_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
